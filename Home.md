@@ -6,7 +6,10 @@ This wiki is primarily aimed at developers contributing to Corpus. If you're loo
 
 ## Important Pages
 
-| Sl No | Page Title |
-|:-----:|:----------:|
-| 1 | Tech Stack |
-| 2 | User Module |
+### Software Architecture
+
+- [[Tech Stack]]
+
+### Modules
+
+- [[User Module]]
