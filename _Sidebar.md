@@ -7,4 +7,5 @@ Corpus Wiki
 ## Modules
 
 - [[User Auth Module]]
+- [[Alumni Module]]
 - ...and more!
