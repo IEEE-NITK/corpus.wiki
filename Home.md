@@ -12,4 +12,4 @@ This wiki is primarily aimed at developers contributing to Corpus. If you're loo
 
 ### Modules
 
-- [[User Module]]
+- [[User Auth Module]]
