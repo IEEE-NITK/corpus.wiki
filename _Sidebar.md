@@ -6,5 +6,5 @@ Corpus Wiki
 
 ## Modules
 
-- [[Auth Module]]
+- [[User Auth Module]]
 - ...and more!
