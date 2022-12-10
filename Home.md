@@ -13,3 +13,4 @@ This wiki is primarily aimed at developers contributing to Corpus. If you're loo
 ### Modules
 
 - [[User Auth Module]]
+- [[Alumni Module]]
