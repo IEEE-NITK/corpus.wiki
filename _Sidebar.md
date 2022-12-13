@@ -7,5 +7,13 @@ Corpus Wiki
 ## Modules
 
 - [[User Auth Module]]
+- [[Recruitments Module]]
+- [[Inventory Module]]
+- [[Projects Module]]
+- [[Announcements Module]]
+- [[Treasury Module]]
+- [[Media Module]]
+- [[NEP Module]]
+- [[Codebuddy Module]]
 - [[Alumni Module]]
 - ...and more!
