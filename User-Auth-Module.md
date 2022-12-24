@@ -21,6 +21,15 @@ To give a base user model that other user types can reference. This abstracts th
 - CorpusUser extends AbstractUser
   - phone: PhoneNumberField
 
+- ExecutiveMember:
+  - corpus_user: OneToOne with CorpusUser
+  - other fields (TODO)
+
+- StudentMember:
+  - corpus_user: OneToOne with CorpusUser
+  - other fields (TODO)
+
+
 ## Who can access?
 
 - Anyone can access this module
