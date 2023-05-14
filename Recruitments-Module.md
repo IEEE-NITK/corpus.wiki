@@ -1,0 +1,45 @@
+## Purpose
+
+IEEE NITK conducts recruitments for executive members and onboarding of student members on a yearly basis. The process of recruitment involves a lot of management of student data, finding optimal interview slots, etc. Student membership also involves a large volume of students interested in taking up student membership, which also adds to the information management requirement.
+
+## Features
+
+- Applicants can view the status of their application and the scheduled interview slots.
+- Applicants can fill in their domains of interest so that interviewers can be slotted accordingly.
+- Members can schedule interviews, provide feedback on candidates and update the status of a candidate.
+- Members can choose to automatically schedule interviews based on best fit.
+- Members can view a pool of questions that can be used during the interview.
+- Student member applicants can sign on and follow instructions on how to apply for their student membership.
+
+## Pages
+
+- Applicant Dashboard
+- Applicant Input Form (interests, etc.)
+- Evaluator Dashboard
+- Slotting Page
+- Candidate Feedback Form (for each slot)
+- Student Membership Instructions Page
+- Active Candidates List Page
+
+## Models
+
+- RecsMember
+  - exec_member: OneToOne with ExecutiveMember
+  - is_recs_admin: Boolean
+
+- RecsApplicant
+  - roll_number: Regex verified Text
+  - email: Email
+  - active: Boolean
+
+- ApplicantSIG
+  - applicant_id: Foreign key with RecsApplicant
+  - sig: Text Choice
+
+TODO
+
+## Who can access?
+
+- Logged in users can access the Applicant pages (based on year criteria)
+- Executive Members can access Evaluator Pages
+- Recs Admins can access slotting and other recruitment admin pages
