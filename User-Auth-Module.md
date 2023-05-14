@@ -23,6 +23,7 @@ To give a base user model that other user types can reference. This abstracts th
 
 - ExecutiveMember:
   - corpus_user: OneToOne with CorpusUser
+  - interests: TODO
   - other fields (TODO)
 
 - StudentMember:
