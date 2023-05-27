@@ -22,6 +22,7 @@ This application can help streamline all this data and information into one cent
 - [[Recruitments Module]]
 - [[Inventory Module]]
 - [[Projects Module]]
+- [[Events Module]]
 - [[Announcements Module]]
 - [[Treasury Module]]
 - [[Media Module]]
