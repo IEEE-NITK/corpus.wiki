@@ -10,6 +10,7 @@ Corpus Wiki
 - [[Recruitments Module]]
 - [[Inventory Module]]
 - [[Projects Module]]
+- [[Events Module]]
 - [[Announcements Module]]
 - [[Treasury Module]]
 - [[Media Module]]
