@@ -53,3 +53,4 @@ To give a base user model that other user types can reference. This abstracts th
 ## References
 
 - [django-phonenumber-field](https://django-phonenumber-field.readthedocs.io/en/latest/index.html)
+- [django-allauth](https://django-allauth.readthedocs.io/en/latest/index.html)
