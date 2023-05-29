@@ -18,18 +18,33 @@ To give a base user model that other user types can reference. This abstracts th
 
 ## Models
 
-- CorpusUser extends AbstractUser
-  - phone: PhoneNumberField
+- CorpusUser
+  - phone
+  - gender
 
-- ExecutiveMember:
-  - corpus_user: OneToOne with CorpusUser
-  - interests: TODO
-  - other fields (TODO)
+- ExecutiveMember
+  - corpus_user
+  - sig
+  - edu_email
+  - roll_number
+  - reg_number
+  - ieee_number
+  - ieee_email
+  - linkedin
+  - github
+  - nep
 
 - StudentMember:
-  - corpus_user: OneToOne with CorpusUser
-  - other fields (TODO)
+  - corpus_user
+  - roll_number
+  - reg_number
+  - edu_email
+  - ieee_number
+  - nep
 
+- Interests
+  - exec_member
+  - interest
 
 ## Who can access?
 
