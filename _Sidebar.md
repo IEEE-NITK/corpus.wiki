@@ -3,6 +3,7 @@ Corpus Wiki
 
 - [[Home]] of the Wiki
 - [[Tech Stack]] used
+- [ER Diagrams](https://dbdocs.io/nishantnayak2001/Corpus?view=relationships)
 
 ## Modules
 
