@@ -25,12 +25,11 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 
 - RecsMember
   - exec_member: OneToOne with ExecutiveMember
-  - is_recs_admin: Boolean
 
 - RecsApplicant
   - roll_number: Regex verified Text
-  - email: Email
-  - active: Boolean
+  - edu_email
+  - active
 
 - ApplicantSIG
   - applicant_id: Foreign key with RecsApplicant
