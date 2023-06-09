@@ -1,6 +1,6 @@
 ## Purpose
 
-IEEE NITK conducts recruitments for executive members and onboarding of student members on a yearly basis. The process of recruitment involves a lot of management of student data, finding optimal interview slots, etc. Student membership also involves a large volume of students interested in taking up student membership, which also adds to the information management requirement.
+IEEE NITK conducts recruitments for executive members and onboarding of student members on a yearly basis. The process of recruitment involves a lot of management of student data, finding optimal interview slots, etc. This module will help to become an end to end platform for managing all the logistics of recruitments.
 
 ## Features
 
@@ -9,9 +9,8 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 - Members can schedule interviews, provide feedback on candidates and update the status of a candidate.
 - Members can choose to automatically schedule interviews based on best fit (and create Google Calendar events with Google Meet links).
 - Members can view a pool of questions that can be used during the interview.
-- Student member applicants can sign on and follow instructions on how to apply for their student membership.
 - Members can upload test results from test platforms like HackerEarth in order to update status of applicants.
-- Members can view the applicant's Club Preference Order which will be pulled from the SC Preference Form
+- Members can view the applicant's Club Preference Order which will be pulled from the SC Preference Form.
 
 ## Pages
 
@@ -20,7 +19,6 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 - Evaluator Dashboard
 - Slotting Page
 - Candidate Feedback Form (for each slot and each round of interview)
-- Student Membership Instructions Page
 - Active Candidates List Page
 - External Test Site Report Upload Page
 
@@ -44,7 +42,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
   - sig
   - interest
 
-- Questions
+- Question
   - type
   - question
   - options
