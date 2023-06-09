@@ -28,6 +28,7 @@ To give a base user model that other user types can reference. This abstracts th
   - edu_email
   - roll_number
   - reg_number
+  - minor_branch
   - ieee_number
   - ieee_email
   - linkedin
