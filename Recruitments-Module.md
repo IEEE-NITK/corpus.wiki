@@ -28,6 +28,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
   - exec_member: OneToOne with ExecutiveMember
 
 - Applicant
+  - corpus_user
   - roll_number
   - edu_email
   - active
