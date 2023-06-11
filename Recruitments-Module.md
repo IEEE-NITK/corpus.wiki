@@ -24,10 +24,10 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 
 ## Models
 
-- RecsMember
+- Member
   - exec_member: OneToOne with ExecutiveMember
 
-- RecsApplicant
+- Applicant
   - roll_number
   - edu_email
   - active
@@ -37,7 +37,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
   - other_clubs
 
 <!-- Using Interest to derive SIGs applied to -->
-- ApplicantInterest
+- Interest
   - applicant_id: Foreign key with RecsApplicant
   - sig
   - interest
