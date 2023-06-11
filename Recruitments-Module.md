@@ -45,6 +45,8 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 
 - Question
   - type
+  - sig
+  - topic
   - question
   - options
   - solution
