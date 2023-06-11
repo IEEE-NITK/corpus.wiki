@@ -43,7 +43,7 @@ To give a base user model that other user types can reference. This abstracts th
   - ieee_number
   - nep
 
-- Interests
+- Interest
   - exec_member
   - interest
 
