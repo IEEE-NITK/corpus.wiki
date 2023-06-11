@@ -39,7 +39,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 
 <!-- Using Interest to derive SIGs applied to -->
 - Interest
-  - applicant_id: Foreign key with RecsApplicant
+  - applicant: Foreign key with RecsApplicant
   - sig
   - interest
 
@@ -58,7 +58,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
   - interviewer_3
 
 - Feedback
-  - interview_id
+  - interview
   - feedback
   - rating_1
   - rating_2
