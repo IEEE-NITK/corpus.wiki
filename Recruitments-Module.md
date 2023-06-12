@@ -53,7 +53,7 @@ IEEE NITK conducts recruitments for executive members and onboarding of student 
 
 - Interview
   - start_time
-  - duration
+  - end_time
   - applicant
   - interviewer_1
   - interviewer_2
