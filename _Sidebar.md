@@ -9,13 +9,13 @@ Corpus Wiki
 
 - [[User Auth Module]]
 - [[Recruitments Module]]
-- [[Inventory Module]]
-- [[Projects Module]]
 - [[Events Module]]
-- [[Announcements Module]]
-- [[Treasury Module]]
 - [[Media Module]]
+- [[Projects Module]]
 - [[NEP Module]]
 - [[Codebuddy Module]]
+- [[Announcements Module]]
 - [[Alumni Module]]
+- [[Treasury Module]]
+- [[Inventory Module]]
 - ...and more!
