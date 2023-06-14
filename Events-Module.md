@@ -28,3 +28,7 @@ TODO
 - All users can view the Events Calendar
 - All Executive Members can view the Events Dashboard and Event Creation page
 - All Core Members can view the Report Generation pages
+
+## References
+
+- Guidelines to be taken from the [Event Management Template](https://docs.google.com/document/d/1PCK4JjAQzAcrA8GZ-HElt395w1kyh9Dmja8QoJLB6dc/edit?usp=sharing).
