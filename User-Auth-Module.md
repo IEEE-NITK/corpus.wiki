@@ -47,6 +47,10 @@ To give a base user model that other user types can reference. This abstracts th
   - exec_member
   - interest
 
+- Core
+  - post
+  - exec_member
+
 ## Who can access?
 
 - Anyone can access this module
