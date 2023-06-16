@@ -28,9 +28,12 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
   - end_time
   - registration_url
   - meeting_url
+  - instagram_url
+  - linkedin_url
   - location
   - category
   - society
+  - visibility
   - poc (exec_member)
 
 - Volunteer
@@ -43,10 +46,11 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
   - description
   - resources
   - student_turnout
-  - faculty_turnout
-  - social_url
+  - faculty_turnout 
   - photo_1
   - photo_2
+  - iic_report_url
+  - dsw_report_url
 
 ## Who can access?
 
