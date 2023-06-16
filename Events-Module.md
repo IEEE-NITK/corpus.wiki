@@ -59,3 +59,5 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
 - Guidelines to be taken from the [Event Management Template](https://docs.google.com/document/d/1PCK4JjAQzAcrA8GZ-HElt395w1kyh9Dmja8QoJLB6dc/edit?usp=sharing).
 - [Instagram Media Publish API](https://developers.facebook.com/docs/instagram-api/reference/ig-user/media)
 - [Unofficial Instagram Python Client - instagrapi](https://adw0rd.github.io/instagrapi/)
+- [LinkedIn Posts API](https://learn.microsoft.com/en-us/linkedin/marketing/integrations/community-management/shares/posts-api)
+- [Telegram Send Message API](https://core.telegram.org/method/messages.sendMessage)
