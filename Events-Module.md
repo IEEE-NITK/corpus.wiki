@@ -21,7 +21,32 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
 
 ## Models
 
-TODO
+- Event
+  - title
+  - caption
+  - start_time
+  - end_time
+  - registration_url
+  - meeting_url
+  - location
+  - category
+  - society
+  - poc (exec_member)
+
+- Volunteer
+  - event
+  - exec_member
+
+- Report
+  - event
+  - objective
+  - description
+  - resources
+  - student_turnout
+  - faculty_turnout
+  - social_url
+  - photo_1
+  - photo_2
 
 ## Who can access?
 
