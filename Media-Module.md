@@ -17,6 +17,22 @@ The IEEE NITK Media Team follows a strict workflow for all tasks that they take 
 
 ## Models
 
+- Member
+  - exec_member
+  - role
+
+- Request
+  - event
+  - material
+  - deadline
+  - instructions (tbd after meet with stakeholders)
+
+- Assignment
+  - request
+  - member
+
+TODO
+
 
 ## Who can access?
 
