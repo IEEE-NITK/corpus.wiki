@@ -23,7 +23,7 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
 
 - Event
   - title
-  - caption
+  - description
   - start_time
   - end_time
   - registration_url
