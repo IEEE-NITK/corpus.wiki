@@ -31,15 +31,16 @@ The IEEE NITK Media Team follows a strict workflow for all tasks that they take 
   - request
   - member
 
-TODO
-
+- Content (name tbd after meet with stakeholders)
+  - request
+  - caption
+  - canva_url
 
 ## Who can access?
 
 - Media lead can access Media dashboard
 - Media team members can access individual media item pages assigned to them
 - Event POCs can access Media request page
-
 
 ## References
 
