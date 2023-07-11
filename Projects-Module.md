@@ -20,6 +20,14 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 
 ## Models
 
+- Project
+
+- Review
+
+- Member
+
+- Proposal
+
 TODO
 
 ## Who can access?
