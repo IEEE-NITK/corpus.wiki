@@ -21,12 +21,23 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 ## Models
 
 - Project
-
-- Review
+  - type
+  - title
+  - abstract
+  - domain
+  - sig
+  - links
 
 - Member
+  - exec_member
+  - role
 
 - Proposal
+  - project
+  - goals
+  - 
+
+- Review
 
 TODO
 
