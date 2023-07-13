@@ -20,6 +20,8 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 
 ## Models
 
+> The models in the Projects Module use a NoSQL database. The reason for this choice is because a lot of the properties on the data are not fully structured. For example, a project can have any number of goals, any number of phases in the timeline (it does have a theoretical upper bound), the project reviews can have many number of fields, etc. The ER Diagram for this module is separately hosted here. 
+
 - Project
   - type
   - title
