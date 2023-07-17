@@ -34,6 +34,7 @@ To give a base user model that other user types can reference. This abstracts th
   - linkedin
   - github
   - nep
+  - date_joined
 
 - StudentMember:
   - corpus_user
@@ -42,14 +43,18 @@ To give a base user model that other user types can reference. This abstracts th
   - edu_email
   - ieee_number
   - nep
+  - date_joined
 
 - Interest
   - exec_member
   - interest
+  - updated_at
 
 - Core
   - post
   - exec_member
+  - term_start
+  - term_end
 
 ## Who can access?
 
