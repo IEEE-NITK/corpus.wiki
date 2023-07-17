@@ -26,6 +26,7 @@ The IEEE NITK Media Team follows a strict workflow for all tasks that they take 
   - material
   - deadline
   - instructions (tbd after meet with stakeholders)
+  - created_at
 
 - Assignment
   - request
