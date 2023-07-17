@@ -35,6 +35,7 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
   - society
   - visibility
   - poc (exec_member)
+  - created_at
 
 - Volunteer
   - event
@@ -51,6 +52,7 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
   - photo_2
   - iic_report_url
   - dsw_report_url
+  - created_at
 
 ## Who can access?
 
