@@ -23,11 +23,17 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 - Project
   - type
   - title
-  - abstract
   - domain
   - sig
-  - society
+  - proposal
+
+- Abstract
+  - project
+  - data
   - links
+  - tags
+  - created_at
+  - updated_at
 
 - Member
   - exec_member
@@ -35,13 +41,24 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - role
 
 - Proposal
-  - project
+  - abstract
   - goals
   - prerequisites
   - objectives
   - deliverables
   - milestones
   - timeline
+  - society
+  - created_at
+  - updated_at
+
+- Budget
+  - project
+  - quantity
+  - item
+  - description
+  - cost
+  - source
 
 - Review
   - project
@@ -50,7 +67,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - description
   - date_created
 
-TODO 
+TODO
 
 ## Who can access?
 
