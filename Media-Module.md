@@ -36,6 +36,7 @@ The IEEE NITK Media Team follows a strict workflow for all tasks that they take 
   - request
   - caption
   - canva_url
+  - updated_at
 
 ## Who can access?
 
