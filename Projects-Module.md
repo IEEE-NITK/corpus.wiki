@@ -48,6 +48,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - deliverables
   - milestones
   - timeline
+  - required_mentees
   - society
   - created_at
   - updated_at
