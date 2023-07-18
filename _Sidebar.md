@@ -12,10 +12,10 @@ Corpus Wiki
 - [[Events Module]]
 - [[Media Module]]
 - [[Projects Module]]
+- [[Inventory Module]]
+- [[Treasury Module]]
 - [[NEP Module]]
 - [[Codebuddy Module]]
 - [[Announcements Module]]
 - [[Alumni Module]]
-- [[Treasury Module]]
-- [[Inventory Module]]
 - ...and more!
