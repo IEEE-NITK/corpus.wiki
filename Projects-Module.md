@@ -59,6 +59,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - description
   - cost
   - source
+  - status
 
 - Review
   - project
@@ -66,8 +67,6 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - management
   - description
   - date_created
-
-TODO
 
 ## Who can access?
 
