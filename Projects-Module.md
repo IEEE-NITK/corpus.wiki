@@ -8,6 +8,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 - Project Heads can review project proposals.
 - Treasurers can review project budgets.
 - Executive Members can onboard project mentees.
+- Potential project mentees can choose to apply for selected projects.
 - Project Heads can schedule project review meets and provide feedback on projects.
 
 ## Pages
@@ -16,6 +17,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 - Project Proposal form
 - Project Dashboard
 - Individual Project page
+- Project Application page
 - Project Review page
 
 ## Models
@@ -36,9 +38,22 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - updated_at
 
 - Member
-  - exec_member
+  - corpus_user
   - project
   - role
+
+- Priority
+  - corpus_user
+  - priority_1
+  - priority_2
+  - priority_3
+  - priority_4
+  - priority_5
+
+- Application
+  - corpus_user
+  - project
+  - reason
 
 - Proposal
   - abstract
@@ -72,4 +87,5 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
 ## Who can access?
 
 - Executive Members can access the project pages, and in the proposal phase can access project creation and proposal pages.
+- All Executive and Student members can respectively access the Project Application pages for Executive and Envision projects.
 - Project Heads can access the Project Review page
