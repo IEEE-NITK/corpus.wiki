@@ -19,18 +19,18 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
 
 ## Models
 
-- Book
-  - title
-  - edition
-  - author
-  - category
-  - topic
-  - quantity
-
 - Item
   - category
   - name
   - description
+  - quantity
+
+- Book
+  - item
+  - edition
+  - author
+  - category
+  - topic
   - quantity
 
 - Request
@@ -40,7 +40,6 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
   - purpose
   - borrow_date
   - return_date
-  - item_type
   - item
   - status
   - response
