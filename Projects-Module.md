@@ -74,7 +74,6 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - description
   - cost
   - source
-  - status
 
 - Review
   - project
