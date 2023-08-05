@@ -47,7 +47,6 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
   - description
   - cost
   - source
-  - status
 
 - Report
   - event
