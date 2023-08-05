@@ -41,10 +41,6 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
   - borrow_date
   - return_date
   - item
-  - status
-  - response
-
-TODO
 
 ## Who can access?
 
