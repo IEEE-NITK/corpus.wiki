@@ -31,16 +31,15 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
   - author
   - category
   - topic
-  - quantity
 
 - Request
   - corpus_user
+  - item
   - reason
   - purpose_type
   - purpose
   - borrow_date
   - return_date
-  - item
 
 ## Who can access?
 
