@@ -17,5 +17,6 @@ Corpus Wiki
 - [[NEP Module]]
 - [[Codebuddy Module]]
 - [[Announcements Module]]
+- [[Approvals Module]]
 - [[Alumni Module]]
 - ...and more!
