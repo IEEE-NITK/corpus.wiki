@@ -35,6 +35,7 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
 - Request
   - corpus_user
   - item
+  - quantity
   - reason
   - purpose_type
   - purpose
