@@ -29,4 +29,5 @@ This application can help streamline all this data and information into one cent
 - [[NEP Module]]
 - [[Codebuddy Module]]
 - [[Announcements Module]]
+- [[Approvals Module]]
 - [[Alumni Module]]
