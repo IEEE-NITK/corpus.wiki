@@ -18,8 +18,10 @@ The Treasury at IEEE NITK consists mainly of the Treasurer(s), Chairperson and C
 
 - Transaction
   - amount
+  - type
   - account
   - approval
+  - created_at
 
 - Bill
   - transaction
@@ -27,6 +29,7 @@ The Treasury at IEEE NITK consists mainly of the Treasurer(s), Chairperson and C
   - date
   - source
   - bill
+  - submitted_by
 
 ## Who can access?
 
