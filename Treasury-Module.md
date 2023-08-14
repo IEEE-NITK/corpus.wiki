@@ -4,15 +4,30 @@ The Treasury at IEEE NITK consists mainly of the Treasurer(s), Chairperson and C
 
 ## Features
 
-
+- Treasurers will be able to approve any pending budget requests
+- Treasurers will be able to generate financial reports for specified date periods
+- Treasurers will be able to keep track of incoming/outgoing revenue flows
 
 ## Pages
 
+- Treasury Approvals Page
+- Treasury Report Generation Page
+- Treasury Balance Updation Page
 
 ## Models
 
+- Transaction
+  - amount
+  - account
+  - approval
+
+- Bill
+  - transaction
+  - number
+  - date
+  - source
+  - bill
 
 ## Who can access?
 
-
-## References
+- Treasurers and equivalent or higher core post holders will be able to access the Treasury module
