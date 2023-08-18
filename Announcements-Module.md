@@ -5,6 +5,7 @@ A lot of important announcements get lost in WhatsApp groups. An announcements/n
 ## Features
 
 - Core members can add announcements depending on severity/importance and group of recipients.
+- Notifications can go either as a banner on the top of the website or in a notification section 
 
 ## Pages
 
@@ -15,6 +16,7 @@ A lot of important announcements get lost in WhatsApp groups. An announcements/n
 - Announcement
   - importance
   - recipient
+  - title
   - content
 
 ## Who can access?
