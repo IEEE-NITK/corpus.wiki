@@ -11,6 +11,8 @@ A lot of processes in IEEE NITK require approvals, often from several people bef
 
 ### Resources integrated with Approvals
 
+> TODO: Add the approval flow for each item below
+
 - Student Membership
 - Core Posts
 - Recruitment Admin Members
