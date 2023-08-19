@@ -10,8 +10,13 @@ To provide the alumni of IEEE NITK a portal to check on the happenings of the cl
 
 ## Pages
 
+- Newsletter Page
+- Contact details page
+
 ## Models
+
+Nothing to see here ...yet
 
 ## Who can access?
 
-- Alumni
+- Alumni can access the module
