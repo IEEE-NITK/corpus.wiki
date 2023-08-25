@@ -23,7 +23,7 @@ To give a base user model that other user types can reference. This abstracts th
   - gender
 
 - ExecutiveMember
-  - corpus_user
+  - user
   - sig
   - edu_email
   - roll_number
@@ -37,7 +37,7 @@ To give a base user model that other user types can reference. This abstracts th
   - date_joined
 
 - StudentMember:
-  - corpus_user
+  - user
   - roll_number
   - reg_number
   - edu_email
