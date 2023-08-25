@@ -38,12 +38,12 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - updated_at
 
 - Member
-  - corpus_user
+  - user
   - project
   - role
 
 - Priority
-  - corpus_user
+  - user
   - priority_1
   - priority_2
   - priority_3
@@ -51,7 +51,7 @@ The selling point of IEEE NITK is the cutting-edge projects that we undertake as
   - priority_5
 
 - Application
-  - corpus_user
+  - user
   - project
   - reason
 
