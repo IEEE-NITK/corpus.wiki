@@ -33,7 +33,7 @@ IEEE NITK maintains a vast inventory of hardware, books and goodies. These items
   - topic
 
 - Request
-  - corpus_user
+  - user
   - item
   - quantity
   - reason
