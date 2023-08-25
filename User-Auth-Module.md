@@ -52,6 +52,7 @@ To give a base user model that other user types can reference. This abstracts th
 
 - Core
   - post
+  - sig
   - exec_member
   - term_start
   - term_end
