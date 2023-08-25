@@ -18,7 +18,7 @@ To give a base user model that other user types can reference. This abstracts th
 
 ## Models
 
-- CorpusUser
+- User
   - phone
   - gender
 
