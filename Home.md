@@ -22,6 +22,7 @@ This application can help streamline all this data and information into one cent
 - [[User Auth Module]]
 - [[Inventory Module]]
 - [[Approvals Module]]
+- [[Achievements Module]]
 - [[Events Module]]
 - [[Media Module]]
 - [[Treasury Module]]
