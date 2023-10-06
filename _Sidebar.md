@@ -10,6 +10,7 @@ Corpus Wiki
 - [[User Auth Module]]
 - [[Inventory Module]]
 - [[Approvals Module]]
+- [[Achievements Module]]
 - [[Events Module]]
 - [[Media Module]]
 - [[Treasury Module]]
