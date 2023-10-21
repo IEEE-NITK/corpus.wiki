@@ -1,0 +1,30 @@
+## Purpose
+
+IEEE NITK (its members and the student branch itself) gather a lot of achievements every year. A lot of these aren't publicized or documented. This module aims to bring visibility to the achievements of the members of IEEE NITK.
+
+## Features
+
+- Executive Members will be able to report their own achievements
+- Core members will be able to report achievements of other members or the student branch itself
+- Everyone can view noteworthy achievements on a public facing dashboard
+
+## Pages
+
+- Add achievement page
+- Awards Page
+- Publications Page
+- Member Achievements Page (Hall of Fame page)
+
+## Models
+
+- Achievement
+
+- Publication 
+
+TODO
+
+## Who can access?
+
+- Executive Members can access the Add Achievements Page
+- All users can access the awards, publications and member achievements page
+
