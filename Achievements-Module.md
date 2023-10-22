@@ -18,10 +18,19 @@ IEEE NITK (its members and the student branch itself) gather a lot of achievemen
 ## Models
 
 - Achievement
+  - title
+  - year
+  - url
+  - user
+  - description
+  - tag
 
-- Publication 
-
-TODO
+- Publication
+  - title
+  - year
+  - url
+  - authors
+  - user
 
 ## Who can access?
 
