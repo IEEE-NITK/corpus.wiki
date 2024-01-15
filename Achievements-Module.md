@@ -25,6 +25,9 @@ Since these pages are part of the public facing webpages, these pages and models
   - url
   - user
   - description
+
+- Tag
+  - achievement
   - tag
 
 - Publication
