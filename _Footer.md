@@ -1,1 +1,1 @@
-Copyright © 2023 All rights reserved | Made with 💙 by [IEEE NITK](https://ieee.nitk.ac.in/)
+Copyright © 2024 All rights reserved | Made with 💙 by [IEEE NITK](https://ieee.nitk.ac.in/)
