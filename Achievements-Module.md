@@ -10,6 +10,8 @@ IEEE NITK (its members and the student branch itself) gather a lot of achievemen
 
 ## Pages
 
+Since these pages are part of the public facing webpages, these pages and models will be present in the `pages` application.
+
 - Add achievement page
 - Awards Page
 - Publications Page
