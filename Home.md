@@ -15,7 +15,7 @@ This application can help streamline all this data and information into one cent
 ### Software Architecture
 
 - [[Tech Stack]]
-- [ER Diagrams](https://dbdocs.io/ieee/corpus)
+- [ER Diagrams](https://dbdocs.io/nishantnayak2001/Corpus)
 
 ### Modules
 
