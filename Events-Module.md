@@ -6,6 +6,7 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
 
 - Anyone can register for an event
 - Webmasters can create template-based event landing pages
+- Core members can send event-related emails to participants
 - Members can schedule events on the annual calendar.
 - Members can assign POCs for each event.
 - Members can raise requests to the website and media teams for outreach content.
