@@ -1,9 +1,11 @@
 ## Purpose
 
-IEEE NITK conducts several events (workshops, talks, competitions, etc.) throughout the year. Keeping track of event schedules, POCs, volunteers and requests to the media/website teams becomes tedious. Once the event concludes, up to 3 reports have to be made for the event (IIC, Institute and IEEE vTools). Additionally, quarterly/half-yearly/yearly reports have to be compiled with the details of each event. The Events Module will serve as the single source of truth for all event related information and ease the process of preparing reports for any and all use cases.
+IEEE NITK conducts several events (workshops, talks, competitions, etc.) throughout the year. Most of these events have registrations on the website itself and follow a very similar template. Keeping track of event schedules, POCs, volunteers and requests to the media/website teams becomes tedious. Once the event concludes, up to 3 reports have to be made for the event (IIC, Institute and IEEE vTools). Additionally, quarterly/half-yearly/yearly reports have to be compiled with the details of each event. The Events Module will serve as the single source of truth for all event related information and ease the process of preparing reports for any and all use cases.
 
 ## Features
 
+- Anyone can register for an event
+- Webmasters can create template-based event landing pages
 - Members can schedule events on the annual calendar.
 - Members can assign POCs for each event.
 - Members can raise requests to the website and media teams for outreach content.
@@ -14,6 +16,7 @@ IEEE NITK conducts several events (workshops, talks, competitions, etc.) through
 
 ## Pages
 
+- [Template] Event Landing Page
 - Events Calendar/Dashboard page
 - Event Creation page
 - Individual Event Management page
